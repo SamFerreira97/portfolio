@@ -2,7 +2,7 @@
 
 [Acesse o portfólio](https://samferreira97.github.io/portfolio/)
 
-Site estático em português para apresentar sistemas de gestão e catálogos comerciais, com foco em clientes. O design parte da proposta `portfolio-redesign.html` fornecida pelo autor: fundo concreto, texto azul-marinho, destaque amarelo e fontes Bricolage Grotesque e IBM Plex Sans.
+Site estático em português que apresenta a trajetória profissional e acadêmica de Samuel Ferreira, seus projetos de tecnologia, competências em análise de dados, formação e produção científica, além de serviços e catálogos comerciais. A identidade visual utiliza temas claro e escuro, destaques em violeta e fontes Bricolage Grotesque e IBM Plex Sans.
 
 ## Projetos
 
@@ -12,6 +12,10 @@ Site estático em português para apresentar sistemas de gestão e catálogos co
 - **Distribuidora Primo Bode:** catálogo de bebidas com busca, categorias e consulta pelo WhatsApp.
 
 O portfólio não contém o código privado dos sistemas nem bases de dados de atendimentos.
+
+## Produção científica
+
+- Coautoria: **Violência Doméstica e Jogos de Futebol no Distrito Federal: Evidências Empíricas da Libertadores 2025**, Revista Ciência & Polícia, v. 12, n. 2, e26002, 2026. [DOI](https://doi.org/10.59633/2316-8765.2026.454).
 
 ## Estrutura
 
@@ -41,3 +45,4 @@ Filtros de projetos, detalhes de COPOM MULHER e galeria com navegação foram ex
 - [Instagram](https://www.instagram.com/samferreiras2/)
 - [LinkedIn](https://www.linkedin.com/in/samuel-silas-dos-santos-ferreira-928618174/)
 - [GitHub](https://github.com/SamFerreira97)
+
