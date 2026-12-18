@@ -46,3 +46,13 @@ Filtros de projetos, detalhes de COPOM MULHER e galeria com navegação foram ex
 - [LinkedIn](https://www.linkedin.com/in/samuel-silas-dos-santos-ferreira-928618174/)
 - [GitHub](https://github.com/SamFerreira97)
 
+
+## Implantação no Cloudflare Workers
+
+O Worker `samuel-ferreira-portfolio` serve os arquivos estáticos do portfólio. A configuração `wrangler.jsonc` mantém o nome do Worker e o endereço público existentes. A preparação dos arquivos não altera o código HTML, CSS ou JavaScript nem inclui o subdiretório de outro site.
+
+- Comando de build: `node scripts/build-cloudflare.mjs`
+- Comando de deploy: `npx wrangler deploy`
+- Branch de produção: `main`
+
+O script copia apenas os arquivos públicos do portfólio e, se existirem, as pastas de recursos `assets`, `images` e `fonts`. O diretório `dist-cloudflare` é gerado durante o build e não deve ser versionado. A publicação automática requer a conexão do repositório nos Builds do Worker no Cloudflare; o GitHub Pages permanece independente.
